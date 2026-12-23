@@ -1,0 +1,16 @@
+{
+  "name": "kidshuffler",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.31.0",
+  "scripts": {
+    "dev": "pnpm --filter @kidshuffler/shared build && pnpm --parallel --filter @kidshuffler/api --filter @kidshuffler/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm --filter @kidshuffler/shared build && pnpm -r typecheck",
+    "test": "pnpm --filter @kidshuffler/shared build && pnpm -r test",
+    "guide": "pnpm build && node scripts/make-guide.mjs",
+    "start": "node api/dist/index.js"
+  },
+  "devDependencies": { "typescript": "5.9.3" },
+  "engines": { "node": "24.x" }
+}

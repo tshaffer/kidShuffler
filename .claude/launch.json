@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "kidshuffler", "runtimeExecutable": "pnpm", "runtimeArgs": ["dev"], "port": 5180, "url": "http://127.0.0.1:5180" }
+  ]
+}
